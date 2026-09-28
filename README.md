@@ -6,4 +6,4 @@
 - NIM: 10224010
 - Kelas: IF V B
 - Program Studi: Informatika
-- Institusi: STT Cipasung
+- Institusi: Sekolah Tinggi Teknologi Cipasung
